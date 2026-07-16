@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecosystem.Dev | Custom ERP Architect & Developer</title>
+    <meta name="description" content="Portfolio of a Custom ERP Systems Architect & Full-Stack Developer specializing in tailoring software ecosystems, database proxy bridges, real-time sync meshes, and AI-driven fraud detection.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas for Particles -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Header & Navigation -->
+    <header class="glass-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">Ecosystem.Dev</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link btn-contact">Get in Touch</a>
+            </nav>
+
+            <div class="nav-controls">
+                <button id="themeToggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                <button class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-drawer">
+        <nav class="mobile-nav-links">
+            <a href="#about" class="mobile-nav-link">About</a>
+            <a href="#skills" class="mobile-nav-link">Skills</a>
+            <a href="#projects" class="mobile-nav-link">Projects</a>
+            <a href="#experience" class="mobile-nav-link">Experience</a>
+            <a href="#contact" class="mobile-nav-link mobile-btn-contact">Get in Touch</a>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="badge-container">
+                        <span class="glow-badge"><i class="fa-solid fa-diagram-project"></i> Custom ERP &amp; Workflow Architect</span>
+                    </div>
+                    <p class="developer-name">Mohamed Thawfeeq</p>
+                    <h1 class="hero-title">
+                        Tailoring Software <br>
+                        <span class="text-gradient">To Your Workflows</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I build custom ERP ecosystems designed around <span id="typewriter"></span>
+                    </h2>
+                    <p class="hero-description">
+                        I study business operations from the ground up to architect bespoke enterprise platforms—translating manual processes in logistics, materials procurement, workforce timesheets, and treasury clearings into unified digital tools.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Custom Solutions</span>
+                            <i class="fa-solid fa-arrow-down"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Discuss Your Workflow</span>
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Visual (Interactive Floating Grid Dashboard) -->
+                <div class="hero-visual">
+                    <div class="dashboard-mockup">
+                        <div class="dashboard-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="dashboard-title">Ecosystem Control Shell</span>
+                        </div>
+                        <div class="dashboard-body">
+                            <div class="widget-row">
+                                <div class="widget glow-card">
+                                    <div class="widget-icon"><i class="fa-solid fa-cubes"></i></div>
+                                    <div class="widget-info">
+                                        <span class="widget-label">System Architecture</span>
+                                        <span class="widget-value">Interconnected Mesh</span>
+                                    </div>
+                                </div>
+                                <div class="widget glow-card">
+                                    <div class="widget-icon"><i class="fa-solid fa-gauge-high"></i></div>
+                                    <div class="widget-info">
+                                        <span class="widget-label">Database Status</span>
+                                        <span class="widget-value text-success">CONNECTED</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="console-box" id="interactiveConsole">
+                                <div class="console-history" id="consoleHistory">
+                                    <div class="console-line"><span class="c-accent">$</span> git clone ecosystem-dev</div>
+                                    <div class="console-line success"><span class="c-success">✓</span> Connection online to Mongoose DB</div>
+                                    <div class="console-line"><span class="c-accent">$</span> npm run start:production</div>
+                                    <div class="console-line pulse"><span class="c-info">ℹ</span> Ecosystem.Dev shell online. Type 'help' for commands.</div>
+                                </div>
+                                <div class="console-input-row">
+                                    <span class="c-accent">$</span>
+                                    <input type="text" id="consoleInput" placeholder="Type a command..." autocomplete="off">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quick Stats Section -->
+            <div class="quick-stats">
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="5">0</span>
+                        <span class="stat-label">Production Repositories</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="15000">0</span>
+                        <span class="stat-label">Lines of Custom Code</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="12">0</span>
+                        <span class="stat-label">Core Tech Integrations</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="100">0</span><span class="stat-suffix">%</span>
+                        <span class="stat-label">Uptime Architecture</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About / Profile Introduction -->
+        <section id="about" class="section about-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Overview</span>
+                    <h2 class="section-title">Fitting Software to Business Workflows</h2>
+                </div>
+                <div class="about-grid-new">
+
+                    <!-- Profile Photo Card -->
+                    <div class="profile-card glass-card">
+                        <div class="profile-photo-ring">
+                            <img src="assets/MY.jpeg" alt="Mohamed Thawfeeq M" class="profile-photo">
+                        </div>
+                        <h3 class="profile-card-name">Mohamed Thawfeeq M</h3>
+                        <p class="profile-card-title">ERP Systems Architect<br>&amp; Full-Stack Developer</p>
+                        <div class="profile-card-tags">
+                            <!-- AI / Intelligence -->
+                            <span class="tech-tag tag-ai"><i class="fa-solid fa-brain"></i> AI Heuristics</span>
+                            <span class="tech-tag tag-fraud"><i class="fa-solid fa-shield-halved"></i> Fraud Detection</span>
+                            <!-- Frontend -->
+                            <span class="tech-tag tag-react"><i class="fa-brands fa-react"></i> React</span>
+                            <span class="tech-tag tag-rn"><i class="fa-brands fa-react"></i> React Native</span>
+                            <span class="tech-tag tag-js"><i class="fa-brands fa-js"></i> JavaScript</span>
+                            <span class="tech-tag tag-electron"><i class="fa-solid fa-desktop"></i> Electron</span>
+                            <!-- Backend -->
+                            <span class="tech-tag tag-node"><i class="fa-brands fa-node-js"></i> Node.js</span>
+                            <span class="tech-tag tag-express"><i class="fa-solid fa-server"></i> Express</span>
+                            <span class="tech-tag tag-api"><i class="fa-solid fa-code"></i> REST APIs</span>
+                            <span class="tech-tag tag-socket"><i class="fa-solid fa-plug"></i> Socket.io</span>
+                            <span class="tech-tag tag-jwt"><i class="fa-solid fa-key"></i> JWT Auth</span>
+                            <!-- Database -->
+                            <span class="tech-tag tag-mongo"><i class="fa-solid fa-leaf"></i> MongoDB</span>
+                            <span class="tech-tag tag-mysql"><i class="fa-solid fa-database"></i> MySQL</span>
+                            <!-- DevOps -->
+                            <span class="tech-tag tag-nginx"><i class="fa-solid fa-network-wired"></i> Nginx</span>
+                            <span class="tech-tag tag-pm2"><i class="fa-solid fa-circle-nodes"></i> PM2</span>
+                            <span class="tech-tag tag-git"><i class="fa-brands fa-git-alt"></i> Git</span>
+                        </div>
+                        <div class="profile-card-socials">
+                            <a href="https://www.linkedin.com/in/mohamed-thawfeeq" target="_blank" class="profile-social-btn">
+                                <i class="fa-brands fa-linkedin"></i> LinkedIn
+                            </a>
+                            <a href="mailto:m.thawfeeq@gmail.com" class="profile-social-btn">
+                                <i class="fa-solid fa-envelope"></i> Email
+                            </a>
+                        </div>
+                        <div class="profile-availability">
+                            <span class="avail-dot"></span> Available for Opportunities
+                        </div>
+                    </div>
+
+                    <!-- About Text + Highlights -->
+                    <div class="about-right">
+                        <div class="about-text-wrapper">
+                            <p class="lead-text">
+                                I don't force businesses to adapt to off-the-shelf software. I build custom, scalable ERP solutions designed specifically around their existing operational workflows.
+                            </p>
+                            <p>
+                                Having successfully designed and built a comprehensive custom ERP suite for my client, <strong>Alafoo</strong>, my process begins by auditing local, real-world procedures—whether that is managing garage mechanical tasks, coordinating materials requisition notes (MRN), logging biometric employee shifts, or clearing post-dated treasury cheques. I translate these workflows into clean, secure backends and high-performance, responsive frontends.
+                            </p>
+                            <div class="personal-details">
+                                <div class="detail-row">
+                                    <span class="detail-name">Core Specialization:</span>
+                                    <span class="detail-val">Bespoke ERP Ecosystems, High-Performance Admin Dashboards, Real-Time Synchronization Meshes</span>
+                                </div>
+                                <div class="detail-row">
+                                    <span class="detail-name">Deployment Scope:</span>
+                                    <span class="detail-val">Native Mobile Shells (React Native), Desktop Wrappers (Electron), Responsive Cloud Dashboards</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="about-highlights">
+                            <div class="highlight-box glass-card">
+                                <h3>Workflow Translation</h3>
+                                <p>Taking your real-world logistical and operational procedures and translating them directly into database validations and API routing.</p>
+                            </div>
+                            <div class="highlight-box glass-card">
+                                <h3>Ecosystem Synchronization</h3>
+                                <p>Connecting separate modules (procurement, timesheets, assets, banking) through API proxy controllers and socket connections.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Core Toolkit</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Backend & DB -->
+                    <div class="skill-category-card glass-card">
+                        <div class="card-icon"><i class="fa-solid fa-server"></i></div>
+                        <h3>Backend & Databases</h3>
+                        <ul class="skill-list">
+                            <li><span class="skill-bullet"></span> Node.js</li>
+                            <li><span class="skill-bullet"></span> Express.js</li>
+                            <li><span class="skill-bullet"></span> MongoDB & Mongoose</li>
+                            <li><span class="skill-bullet"></span> REST API Architecture</li>
+                            <li><span class="skill-bullet"></span> Authentication (JWT, Roles-Based)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Frontend & Mobile -->
+                    <div class="skill-category-card glass-card">
+                        <div class="card-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Frontend & Mobile</h3>
+                        <ul class="skill-list">
+                            <li><span class="skill-bullet"></span> React & React 19</li>
+                            <li><span class="skill-bullet"></span> React Native (Cross-Platform Mobile)</li>
+                            <li><span class="skill-bullet"></span> Electron (Desktop Apps)</li>
+                            <li><span class="skill-bullet"></span> HTML5 & Vanilla CSS3</li>
+                            <li><span class="skill-bullet"></span> Tailwind CSS</li>
+                        </ul>
+                    </div>
+
+                    <!-- Operations & Real-time -->
+                    <div class="skill-category-card glass-card">
+                        <div class="card-icon"><i class="fa-solid fa-network-wired"></i></div>
+                        <h3>Operations & Real-time</h3>
+                        <ul class="skill-list">
+                            <li><span class="skill-bullet"></span> Socket.io (Real-time Messaging)</li>
+                            <li><span class="skill-bullet"></span> LocalStorage & State Persistence</li>
+                            <li><span class="skill-bullet"></span> Chart-kit (Charting)</li>
+                            <li><span class="skill-bullet"></span> Git & Version Control</li>
+                            <li><span class="skill-bullet"></span> Process Management (PM2, Scripts)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Portfolio Showcase</span>
+                    <h2 class="section-title">Custom Workflow Implementations</h2>
+                    
+                    <!-- Category Filters -->
+                    <div class="project-filters">
+                        <button class="filter-btn active" data-filter="all">All Projects</button>
+                        <button class="filter-btn" data-filter="erp">ERP & Stock</button>
+                        <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                        <button class="filter-btn" data-filter="fintech">Fintech</button>
+                    </div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: Garage ERP -->
+                    <div class="project-card glass-card" data-category="erp">
+                        <div class="project-media">
+                            <div class="carousel-container">
+                                <div class="carousel-track">
+                                    <img src="assets/garage_1_dashboard.png" alt="Garage ERP Dashboard" class="project-img active">
+                                    <img src="assets/garage_2_jobsheet.png" alt="Garage ERP Job Sheets" class="project-img">
+                                    <img src="assets/garage_3_history.png" alt="Garage ERP Stock History" class="project-img">
+                                </div>
+                                <button class="carousel-arrow prev" aria-label="Previous Slide"><i class="fa-solid fa-chevron-left"></i></button>
+                                <button class="carousel-arrow next" aria-label="Next Slide"><i class="fa-solid fa-chevron-right"></i></button>
+                                <div class="carousel-indicators">
+                                    <span class="dot active"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                </div>
+                            </div>
+                            <div class="project-overlay">
+                                <span class="overlay-tag">Active ERP</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Enterprise Fleet Suite</span>
+                            <h3>Garage & Fleet Management ERP</h3>
+                            <p>A mission-critical fleet operations database system that automates mechanical job sheets, inventory allocation, and biometric details.</p>
+                            <div class="project-metrics">
+                                <span><i class="fa-solid fa-shield-halved"></i> <strong>Proxy Integration Bridge:</strong> Features a custom proxy controller linking local garage logs to remote procurement portals.</span>
+                                <span><i class="fa-solid fa-link"></i> <strong>Transactional Reversals:</strong> Auto-restores stock levels when job sheets are updated or deleted before clearance.</span>
+                                <span><i class="fa-solid fa-key"></i> <strong>Multi-Admin Approvals:</strong> Secure workflow requiring split admin approvals for batch stock reductions.</span>
+                            </div>
+                            <div class="project-tech" style="margin-top: 1rem;">
+                                <span>Node.js</span>
+                                <span>Express</span>
+                                <span>MongoDB</span>
+                                <span>React</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Stock & Procurement -->
+                    <div class="project-card glass-card" data-category="erp">
+                        <div class="project-media">
+                            <div class="carousel-container">
+                                <div class="carousel-track">
+                                    <img src="assets/procure_1_mrn.png" alt="Procurement MRN List" class="project-img active">
+                                    <img src="assets/procure_2_approval.png" alt="Procurement Approvals" class="project-img">
+                                    <img src="assets/procure_3_budget.png" alt="Procurement Budget allocation" class="project-img">
+                                    <img src="assets/stockoverview.png" alt="Procurement Stock Overview" class="project-img">
+                                    <img src="assets/materiallist.png" alt="Procurement Materials List" class="project-img">
+                                </div>
+                                <button class="carousel-arrow prev" aria-label="Previous Slide"><i class="fa-solid fa-chevron-left"></i></button>
+                                <button class="carousel-arrow next" aria-label="Next Slide"><i class="fa-solid fa-chevron-right"></i></button>
+                                <div class="carousel-indicators">
+                                    <span class="dot active"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                </div>
+                            </div>
+                            <div class="project-overlay">
+                                <span class="overlay-tag">Procurement</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Materials Flow</span>
+                            <h3>Materials Procurement System</h3>
+                            <p>An enterprise procurement ledger managing Material Requisition Notes (MRN), automated Purchase Orders (PO), and budget allocation logs.</p>
+                            <div class="project-metrics">
+                                <span><i class="fa-solid fa-chart-line"></i> <strong>Dynamic Spending Router:</strong> Processes and routes MRNs automatically based on project cost centers.</span>
+                                <span><i class="fa-solid fa-truck-ramp-box"></i> <strong>Multi-Warehouse Shipment:</strong> Handles stock transfers, calculating real-time material value histories.</span>
+                                <span><i class="fa-regular fa-comment-dots"></i> <strong>Negotiator WebSockets:</strong> Built-in Socket.io workspace for real-time coordination with suppliers.</span>
+                            </div>
+                            <div class="project-tech" style="margin-top: 1rem;">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>Express</span>
+                                <span>Socket.io</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Attendance ERP -->
+                    <div class="project-card glass-card" data-category="erp">
+                        <div class="project-media">
+                            <div class="carousel-container">
+                                <div class="carousel-track">
+                                    <img src="assets/attendance_1_timesheet.png" alt="Timesheets Entry Grid" class="project-img active">
+                                    <img src="assets/attendance_2_leave.png" alt="Vacation leave workflow" class="project-img">
+                                    <img src="assets/attendance holiday.png" alt="Workforce public holidays" class="project-img">
+                                    <img src="assets/assestmanagment.png" alt="Custody asset management" class="project-img">
+                                    <img src="assets/emmployeelist.png" alt="Workforce Employee List" class="project-img">
+                                </div>
+                                <button class="carousel-arrow prev" aria-label="Previous Slide"><i class="fa-solid fa-chevron-left"></i></button>
+                                <button class="carousel-arrow next" aria-label="Next Slide"><i class="fa-solid fa-chevron-right"></i></button>
+                                <div class="carousel-indicators">
+                                    <span class="dot active"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                </div>
+                            </div>
+                            <div class="project-overlay">
+                                <span class="overlay-tag">HR Operations</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Workforce Planning</span>
+                            <h3>Workforce & Attendance ERP</h3>
+                            <p>An internal enterprise tool recording daily employee timesheets, holiday schedules, leave requests, and asset custody handovers.</p>
+                            <div class="project-metrics">
+                                <span><i class="fa-regular fa-calendar-check"></i> <strong>Shift Calculations Engine:</strong> Aggregates employee hours, tracking late logs, holidays, and overtime rules.</span>
+                                <span><i class="fa-solid fa-envelope-open-text"></i> <strong>Approvals Dashboard:</strong> Unified request flow handling leave logs and timesheet correction notes.</span>
+                                <span><i class="fa-solid fa-laptop"></i> <strong>Hardware Custody Records:</strong> Maps specific laptops, devices, or vehicle assets to employee profiles.</span>
+                            </div>
+                            <div class="project-tech" style="margin-top: 1rem;">
+                                <span>React</span>
+                                <span>Express</span>
+                                <span>Mongoose</span>
+                                <span>Tailwind CSS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Ahala Mobile App -->
+                    <div class="project-card glass-card" data-category="mobile">
+                        <div class="project-media">
+                            <div class="carousel-container">
+                                <div class="carousel-track">
+                                    <img src="assets/ahala_1_fuelmaintain.png" alt="Ahala mobile fuel levels" class="project-img active">
+                                    <img src="assets/ahala_2_fuelrecords.png" alt="Ahala mobile logs" class="project-img">
+                                    <img src="assets/ahala_3_tracker.png" alt="Ahala mobile GPS tracker" class="project-img">
+                                </div>
+                                <button class="carousel-arrow prev" aria-label="Previous Slide"><i class="fa-solid fa-chevron-left"></i></button>
+                                <button class="carousel-arrow next" aria-label="Next Slide"><i class="fa-solid fa-chevron-right"></i></button>
+                                <div class="carousel-indicators">
+                                    <span class="dot active"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                </div>
+                            </div>
+                            <div class="project-overlay">
+                                <span class="overlay-tag">Cross-Platform</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">iOS & Android App</span>
+                            <h3>Ahala Logistics Mobile App</h3>
+                            <p>A React Native companion tool for drivers and operators to submit location checkpoints, container levels, and upload delivery assets.</p>
+                            <div class="project-metrics">
+                                <span><i class="fa-solid fa-brain"></i> <strong>AI Anomaly &amp; Fraud Detection:</strong> Runs background heuristic checks comparing fuel container inputs against odometer changes, auto-dispatching warning emails for siphoning or route deviations.</span>
+                                <span><i class="fa-solid fa-map-pin"></i> <strong>Background GPS Service:</strong> Integrated background location trackers transmitting location check-ins periodically.</span>
+                                <span><i class="fa-solid fa-fingerprint"></i> <strong>Biometric Security:</strong> Features FaceID and TouchID authentication gateways before accessing mobile dashboard details.</span>
+                            </div>
+                            <div class="project-tech" style="margin-top: 1rem;">
+                                <span>React Native</span>
+                                <span>Expo</span>
+                                <span>Chart-kit</span>
+                                <span>Tailwind</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Check Banking Tracker -->
+                    <div class="project-card glass-card" data-category="fintech">
+                        <div class="project-media">
+                            <div class="carousel-container">
+                                <div class="carousel-track">
+                                    <img src="assets/cheque_1_ledger.png" alt="Cheque Registry Grid" class="project-img active">
+                                    <img src="assets/cheque_2_bank.png" alt="Bank & LPO Links" class="project-img">
+                                    <img src="assets/cheque_3_audit.png" alt="Status clearance tracks" class="project-img">
+                                </div>
+                                <button class="carousel-arrow prev" aria-label="Previous Slide"><i class="fa-solid fa-chevron-left"></i></button>
+                                <button class="carousel-arrow next" aria-label="Next Slide"><i class="fa-solid fa-chevron-right"></i></button>
+                                <div class="carousel-indicators">
+                                    <span class="dot active"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                </div>
+                            </div>
+                            <div class="project-overlay">
+                                <span class="overlay-tag">Fintech</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Treasury Ledger</span>
+                            <h3>Treasury & Cheque Management Ledger</h3>
+                            <p>A secure internal financial tool to record clearance statuses of incoming/outgoing banking checks, LPOs, and corporate bank connections.</p>
+                            <div class="project-metrics">
+                                <span><i class="fa-solid text-success fa-money-bill-wave"></i> <strong>Check Clearance Registry:</strong> Tracks checks Clearing Status (Cleared, Pending, Overdue) against bank databases.</span>
+                                <span><i class="fa-solid fa-receipt"></i> <strong>Order Invoicing Validations:</strong> Validates payouts directly against active LPOs to avoid duplicate processing.</span>
+                                <span><i class="fa-solid fa-clipboard-list"></i> <strong>Clearance Chronology Logs:</strong> Logs detailed metadata for all cheque updates to comply with audits.</span>
+                            </div>
+                            <div class="project-tech" style="margin-top: 1rem;">
+                                <span>React</span>
+                                <span>Express</span>
+                                <span>Electron</span>
+                                <span>MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Timeline (Ecosystem Integration Blueprint) -->
+        <section id="experience" class="section experience-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">System Integrations</span>
+                    <h2 class="section-title">Ecosystem Integration Blueprint</h2>
+                </div>
+
+                <!-- Graphical Workflow Diagram (Stock -> Cheque -> ERP -> App -> Attendance) -->
+                <div class="blueprint-graphical">
+                    <!-- Node 1: Stock System (Root) -->
+                    <div class="blueprint-row center">
+                        <div class="graph-node main-node">
+                            <div class="node-icon-wrapper"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                            <div class="node-body">
+                                <h5>Materials Procurement System</h5>
+                                <span class="node-sub">Ecosystem Node: Materials & Inventory Core</span>
+                                <ul class="node-bullets">
+                                    <li>MRN workflow validation rules checking budget caps</li>
+                                    <li>Logs incoming vendor invoices to track item price history</li>
+                                    <li>Calculates inventory transfers between multiple sites</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vertical Pipeline 1 -->
+                    <div class="blueprint-connector-vertical">
+                        <div class="connector-line"></div>
+                        <div class="connector-pulse"></div>
+                        <span class="connector-label">Mesh Connection: Invoice Clearance</span>
+                        <div class="payload-tooltip">
+                            <div class="payload-header">JSON Payload</div>
+                            <pre><code>{
+  "event": "invoice_clearance",
+  "source": "StockProxyBridge",
+  "data": {
+    "mrn_id": "MRN-2026-902",
+    "cleared_by_finance": true,
+    "invoice_amount": 42000
+  }
+}</code></pre>
+                        </div>
+                    </div>
+
+                    <!-- Node 2: Cheque Tracker -->
+                    <div class="blueprint-row center">
+                        <div class="graph-node sub-node">
+                            <div class="node-icon-wrapper"><i class="fa-solid fa-money-check-dollar"></i></div>
+                            <div class="node-body">
+                                <h5>Treasury Cheque Tracker</h5>
+                                <span class="node-sub">Ecosystem Node: Fintech Billing Clearance</span>
+                                <ul class="node-bullets">
+                                    <li>Validates incoming cheque statuses (Cleared, Pending)</li>
+                                    <li>Cross-checks amounts against LPOs to block double pay</li>
+                                    <li>Records tamper-proof chronology logs for auditing</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vertical Pipeline 2 -->
+                    <div class="blueprint-connector-vertical">
+                        <div class="connector-line"></div>
+                        <div class="connector-pulse"></div>
+                        <span class="connector-label">Mesh Connection: Operational Sync Trigger</span>
+                        <div class="payload-tooltip">
+                            <div class="payload-header">JSON Payload</div>
+                            <pre><code>{
+  "event": "clearance_approved",
+  "source": "invoiceController",
+  "data": {
+    "lpo_number": "LPO-8042",
+    "payout_released": true,
+    "timestamp": "2026-07-14"
+  }
+}</code></pre>
+                        </div>
+                    </div>
+
+                    <!-- Node 3: Garage ERP (Central Hub) -->
+                    <div class="blueprint-row center">
+                        <div class="graph-node hub-node">
+                            <div class="node-icon-wrapper"><i class="fa-solid fa-warehouse"></i></div>
+                            <div class="node-body">
+                                <h5>Central Fleet Operations ERP</h5>
+                                <span class="node-sub">Ecosystem Node: Central Core Routing Node</span>
+                                <ul class="node-bullets">
+                                    <li>Compiles active garage mechanical job sheets</li>
+                                    <li>Syncs inventory levels via `stockProxyController`</li>
+                                    <li>Auto-reverses stock on pending changes</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vertical Pipeline 3 -->
+                    <div class="blueprint-connector-vertical">
+                        <div class="connector-line"></div>
+                        <div class="connector-pulse"></div>
+                        <span class="connector-label">Mesh Connection: Driver Operations Logs</span>
+                        <div class="payload-tooltip">
+                            <div class="payload-header">JSON Payload</div>
+                            <pre><code>{
+  "event": "driver_checkpoint",
+  "source": "BackgroundLocationService",
+  "data": {
+    "driver_id": "DRV-102",
+    "gps_coordinates": [25.2048, 55.2708],
+    "odometer_log_km": 142500
+  }
+}</code></pre>
+                        </div>
+                    </div>
+
+                    <!-- Node 4: Ahala Mobile App -->
+                    <div class="blueprint-row center">
+                        <div class="graph-node sub-node">
+                            <div class="node-icon-wrapper"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                            <div class="node-body">
+                                <h5>Ahala Logistics Mobile App</h5>
+                                <span class="node-sub">Ecosystem Node: Telemetry Endpoint</span>
+                                <ul class="node-bullets">
+                                    <li>Background GPS coordinates telemetry checks</li>
+                                    <li>AI Fraud Detection: Dispatches warning emails on siphoning logs</li>
+                                    <li>Biometric TouchID/FaceID gatekeeping security</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vertical Pipeline 4 -->
+                    <div class="blueprint-connector-vertical">
+                        <div class="connector-line"></div>
+                        <div class="connector-pulse"></div>
+                        <span class="connector-label">Mesh Connection: Personnel Allocation Logs</span>
+                        <div class="payload-tooltip">
+                            <div class="payload-header">JSON Payload</div>
+                            <pre><code>{
+  "event": "shift_completed",
+  "source": "BiometricGate",
+  "data": {
+    "employee_id": "EMP-409",
+    "hours_worked": 8.5,
+    "hardware_returned": true
+  }
+}</code></pre>
+                        </div>
+                    </div>
+
+                    <!-- Node 5: Workforce Attendance ERP (Leaf) -->
+                    <div class="blueprint-row center">
+                        <div class="graph-node sub-node">
+                            <div class="node-icon-wrapper"><i class="fa-solid fa-users-gear"></i></div>
+                            <div class="node-body">
+                                <h5>Workforce & Attendance ERP</h5>
+                                <span class="node-sub">Ecosystem Node: Resource Verification Endpoint</span>
+                                <ul class="node-bullets">
+                                    <li>Calculates overtime shifts and holiday entries</li>
+                                    <li>Unified request stream for leave requests</li>
+                                    <li>Registry tracking hardware asset custody handovers</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2 class="section-title">Start a Collaboration</h2>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-info-panel">
+                        <h3>Let's talk about your next system!</h3>
+                        <p>Whether you need a custom React portal, a React Native mobile tool, or an entire ERP architecture, I'm here to build it.</p>
+                        
+                        <div class="contact-methods">
+                            <div class="method-item">
+                                <div class="method-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="method-text">
+                                    <span>Send an Email</span>
+                                    <strong>m.thawfeeq@gmail.com</strong>
+                                </div>
+                            </div>
+                            <a href="https://www.linkedin.com/in/mohamed-thawfeeq" target="_blank" class="method-item" style="text-decoration:none;color:inherit;">
+                                <div class="method-icon"><i class="fa-brands fa-linkedin"></i></div>
+                                <div class="method-text">
+                                    <span>Professional Profile</span>
+                                    <strong>linkedin.com/in/mohamed-thawfeeq</strong>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper glass-card">
+                        <form id="portfolioContactForm" onsubmit="event.preventDefault(); handleFormSubmit();">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" required placeholder="Mohamed Thawfeeq">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Your Email</label>
+                                    <input type="email" id="email" required placeholder="m.thawfeeq@gmail.com">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" required placeholder="Project Proposal / System Architecture Inquiry">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="5" required placeholder="Describe your system requirements here..."></textarea>
+                            </div>
+                            <div class="form-row" style="margin-top: 1rem;">
+                                <button type="submit" class="btn btn-primary btn-submit">
+                                    <span>Transmit Inquiry</span>
+                                    <i class="fa-solid fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </form>
+                        <div id="formSuccess" class="form-status-box success-box hidden">
+                            <i class="fa-regular fa-circle-check"></i>
+                            <div>
+                                <h4>Inquiry Transmitted Successfully!</h4>
+                                <p>Your message has been received. I'll review it and get back to you very soon.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 Ecosystem.Dev. Handcrafted in HTML/CSS/JS. All Rights Reserved.</p>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/mohamed-thawfeeq" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
